@@ -12,7 +12,7 @@ development, testing and direct `.flatpak` bundle downloads from the
 ## Prerequisites
 
 ```bash
-flatpak install flathub org.freedesktop.Platform//25.08 org.freedesktop.Sdk//25.08
+flatpak install flathub org.freedesktop.Platform//26.08 org.freedesktop.Sdk//26.08
 ```
 
 ## Build

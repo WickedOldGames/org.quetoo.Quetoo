@@ -1,6 +1,6 @@
 id: org.quetoo.Quetoo
 runtime: org.freedesktop.Platform
-runtime-version: '25.08'
+runtime-version: '26.08'
 sdk: org.freedesktop.Sdk
 command: quetoo
 
@@ -38,8 +38,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/WickedOldGames/Objectively.git
-        tag: v2.2.0
-        commit: dc73d68cfe3db2c008cf455e32ba01a0bc3253ba
+        commit: 60645dce71607ce34737a046e77e3bf4055f6f93
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -51,8 +50,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/WickedOldGames/ObjectivelyGPU.git
-        tag: v2.2.0
-        commit: 19c663a61a1cf77ef8070381837fdd96cb8b39a6
+        commit: 9bf1b7d0421ea35dcd3e42bd872420f200697807
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -66,8 +64,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/WickedOldGames/ObjectivelyMVC.git
-        tag: v2.2.3
-        commit: 8bbdbd2085a2ee8486686fc9e2c1119f15db0d04
+        commit: be71e2a9d4648900d54933f9f5d77fc50d096336
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -82,8 +79,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/WickedOldGames/quetoo-data.git
-        tag: v1.0.31
-        commit: c2261486776626473e4162a5569b64f971b39021
+        tag: v1.0.77
+        commit: d68590957c99e392f430a10becace03fd2b408b0
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -99,8 +96,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/WickedOldGames/quetoo.git
-        tag: v1.0.86
-        commit: 964a2c33142db3e4a93e64862220f28ef1874668
+        tag: v1.0.149
+        commit: 9b397ba5a2b9a0f60b9e40d9b8924e90b6d6d1d7
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
