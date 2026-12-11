@@ -38,8 +38,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/WickedOldGames/Objectively.git
-        tag: v2.2.1
-        commit: c1703280622db5d4ad86c99abbc6bd57b591e903
+        commit: 60645dce71607ce34737a046e77e3bf4055f6f93
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -51,8 +50,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/WickedOldGames/ObjectivelyGPU.git
-        tag: v2.2.4
-        commit: 2e758564c813934433081bac9057237731d23aa0
+        commit: 9bf1b7d0421ea35dcd3e42bd872420f200697807
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -66,8 +64,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/WickedOldGames/ObjectivelyMVC.git
-        tag: v2.5.3
-        commit: 5fa1a996584fd6ed3284b9ff28950f888435c9e3
+        commit: be71e2a9d4648900d54933f9f5d77fc50d096336
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -82,8 +79,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/WickedOldGames/quetoo-data.git
-        tag: v1.0.38
-        commit: 7db48414c9490773c63f7785273efa6bdf557846
+        tag: v1.0.77
+        commit: d68590957c99e392f430a10becace03fd2b408b0
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -99,8 +96,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/WickedOldGames/quetoo.git
-        tag: v1.0.101
-        commit: cdf52f5fb00414ea757c5fe3328ae50a35239916
+        tag: v1.0.149
+        commit: 9b397ba5a2b9a0f60b9e40d9b8924e90b6d6d1d7
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
